@@ -1,4 +1,4 @@
-# 3K Productions | Turnkey graduation balls and student events
+# 3K Productions | Maturitní plesy a studentské akce na klíč
 
 ![3K Productions website mockup](/public/images/content/3KProductions-mockup.jpg)
 
