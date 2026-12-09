@@ -1,24 +1,24 @@
-# 3K Productions | Maturitní plesy a studentské akce na klíč
+# 3K Productions | Turnkey graduation balls and student events
 
-![Mockup webu 3K Productions](/public/images/content/3KProductions-mockup.jpg)
+![3K Productions website mockup](/public/images/content/3KProductions-mockup.jpg)
 
-> 🌐 Náhled webu - moderní, responzivní, postavené v **Next.js**  
+> 🌐 Website preview - modern, responsive, built with **Next.js**  
 
-[🚀 Otevřít web](https://3kprods.netlify.app/)
-
----
-
-## Licence
-
-Tento projekt je chráněn **omezenou licencí**.  
-Kód smí být použit pouze pro **referenční účely** a nesmí být kopírován, modifikován nebo distribuován bez **výslovného písemného souhlasu autora**, pokud není uvedeno jinak ve smlouvě s klientem.
-
-Klient má **neomezená práva** k použití, modifikaci a distribuci kódu pro vlastní účely, včetně **komerčního a produkčního využití**.
-
-Podrobnosti naleznete v souboru [LICENSE](LICENSE.txt).
+[🚀 Open website](https://3kprods.netlify.app/)
 
 ---
 
-**Autor:** Bob Čermák 🛠️
+## License
 
-> ⚡ Vizuální styl a struktura projektu je inspirovaná moderními weby v **Next.js** - čisté layouty, responzivní komponenty a elegantní typografie.
+This project is protected by a **restricted license**.  
+The code may be used for **reference purposes only** and may not be copied, modified or distributed without the **explicit written consent of the author**, unless otherwise stated in the agreement with the client.
+
+The client has **unlimited rights** to use, modify and distribute the code for their own purposes, including **commercial and production use**.
+
+See the [LICENSE](LICENSE.txt) file for details.
+
+---
+
+**Author:** Bob Čermák 🛠️
+
+> ⚡ The visual style and structure of the project are inspired by modern **Next.js** websites - clean layouts, responsive components and elegant typography.
